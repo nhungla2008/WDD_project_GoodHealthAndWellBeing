@@ -39,7 +39,7 @@ h1{
   margin-bottom: 8px;
 }
 .intro p{
-  color: ;
+  color: var(--text-color);
 }
 
 .form1{
@@ -51,7 +51,7 @@ h1{
   gap: 35px;
   align-items: stretch;
 }
-#calculator h4{
+#calculator h3{
   font-size: 1.4rem;
   margin-bottom: 6px;
   color: #2d2d2d;
@@ -249,7 +249,7 @@ select:focus{  /* Applies when the field is actively focused (clicked or tabbed 
   max-width: 780px;
   margin: 0 auto;
 }
-#getHelp h4{
+#getHelp h3{
   font-size: 1.35rem;
   color: #2d2d2d;
   margin-bottom: 22px;
@@ -388,7 +388,7 @@ select:focus{  /* Applies when the field is actively focused (clicked or tabbed 
   background-color: #f9eae0;
   color: #b5683a;
 }
-.support-content h5{
+.support-content h3{
   font-size: 1.25rem;
   font-weight: 600;
   color: #222222;
@@ -422,7 +422,7 @@ select:focus{  /* Applies when the field is actively focused (clicked or tabbed 
 }
 .info{
 	text-decoration: none;
-	color: color: var(--text-color);
+	color: var(--text-color);
 }
 .info:hover{
 	color: var(--secondary-color);

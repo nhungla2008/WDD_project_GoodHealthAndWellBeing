@@ -1,10 +1,3 @@
-/* GG font */
-.jost-<uniquifier {
-  font-family: "Jost", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
-}
 
 html {
   scroll-behavior: smooth;
@@ -23,9 +16,10 @@ h2{
 	font-weight: bold;
 	top: 48px; /* Distance from the top edge of the banner to the heading */
 }
-.welcoming h5{
+.welcoming h3{
   top: 105px; /* Located right below the h1, still within the empty space above */
   line-height: 1.5; /* Sets the vertical spacing between lines of text for readability */
+  font-size: 22px;
 }
 .hero-content{
     position: relative; /* Positions the element relative to its normal flow and allows the positioning properties 'top' and 'z-index' to take effect */
@@ -256,7 +250,6 @@ h2{
 	max-width: 1140px;
     margin: 0 auto;
     padding: 0 32px;
-	font-family: "Jost", sans-serif;
 	text-align: center;
 }
 
