@@ -41,6 +41,14 @@ form.addEventListener("submit", function(event) {
         resultBMI.innerHTML = "<p>Please enter a valid age between 18 and 120.</p>";
         return;
     }
+	if (isNaN(heightCm) || heightCm < 50 || heightCm > 250) {
+        resultBMI.innerHTML = "<p>Please enter a height between 50 cm and 250 cm.</p>";
+        return;
+    }
+    if (isNaN(weightKg) || weightKg < 10 || weightKg > 350) {
+        resultBMI.innerHTML = "<p>Please enter a weight between 10 kg and 350 kg.</p>";
+        return;
+    }
 	
 	// 2. Calculate BMI: Weight (kg) / (Height (m) * Height (m))
 	var heightM = heightCm / 100;
